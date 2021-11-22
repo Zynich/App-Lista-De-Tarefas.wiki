@@ -7,7 +7,7 @@ Data|Versão|Descrição|Autor
 
 ## Usabilidade  
  
-* RNF001. Bibliotecários poderão operar o sistema com pouco treinamento.
+* RNF001. Usuários poderão operar o sistema com pouco treinamento.
 
 
 ## Confiabilidade
@@ -20,18 +20,18 @@ Data|Versão|Descrição|Autor
 
 ## Suportabilidade
  
-* RNF004. Sendo a base do Biblio em Web, o sistema deverá executar em qualquer navegador recomendado.
+* RNF004. O sistema deverá executar em qualquer navegador recomendado.
 
 ## Interfaces com Usuário
 
-* RNF005. A interface deve ser amigável aos usuários não tão experientes com comandos intuitivos de fácil acesso.
+* RNF005. A interface deve ser amigável e com comandos intuitivos.
 
-## Padrão de Navegação e Leiaute
-* RNF006. O sistema possui um layout padrão com um menu fixo com opções para o usuário, contendo uma barra de pesquisa.
+## Navegação e Leiaute
+* RNF006. O sistema possui um layout fixo com opções para o usuário ver, editar e listar suas tarefas.
 
 ## Consistência das Interfaces com Usuário
 
-* RNF007. Com uma interface intuitiva e simples os usuários vão poder através da barra de pesquisa procurar no acervo algo do seu interesse. Todas as fontes vão ser padronizadas de tal forma que o usuário consiga identificar aonde está indo e como proceder sem dificuldades.
+* RNF007. Com uma interface intuitiva e simples os usuários vão poder se organizar sem dificuldades. Todas as fontes vão ser padronizadas de tal forma que o usuário consiga identificar aonde está indo e como proceder sem dificuldades.
 
 ## Interfaces com Sistemas Externos
 
@@ -43,19 +43,19 @@ Data|Versão|Descrição|Autor
 
 ## Interfaces de Comunicação
 
-* RNF010. Dispositivos de serviços remotos.
+* RNF010. Sem interface.
 
 ## Licenciamento
 
-* RNF011. O sistema foi projetado apenas para uso governamental. O estado detém todos os direitos de licenciamento e distribuição.
+* RNF011. Indefinido.
 
 ## Legal
-* RNF012. o sistema não apresentará aos usuários quaisquer dados de cunho privativo. Será apresentado apenas o nome do cliente com os direitos devidamente reservados.
+* RNF012. o sistema não apresentará aos usuários quaisquer dados de cunho privativo.
 
 ## Padrões
 
-* RNF013. O sistema está legal pela lei Nº 0375 DE 23.11.59 de bibliotecas públicas.
+* RNF013. Lei de proteção da propriedade intelectual de programas de computador nº 9.609, de 19 de fevereiro de 1998.
  .
 ## Documentação do sistema
 
-* RNF014. O sistema inclui uma opção de ajuda para quem tiver dificuldades em se cadastrar, informações sobre o sistema. A documentação do sistema ira informações a respeito da biblioteca e suas necessidades e o bibliotecário junto com a equipe de suporte e manutenção irão desenvolver esse documento.
+* RNF014. O sistema inclui uma opção de ajuda para quem tiver dificuldades em criar e organizar suas tarefas e informações sobre o sistema.
