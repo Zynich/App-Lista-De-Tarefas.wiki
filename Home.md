@@ -1,4 +1,4 @@
-# Documentação do Sistema  William, Douglas, Pablo e Vinicius
+# Documentação do Sistema
  - [Documento de Visão](./documento_visao)
  - [Glossário](./glossario)
  - [Diagramas](./diagrama-caso-de-uso)
